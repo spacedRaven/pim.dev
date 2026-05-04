@@ -1,0 +1,34 @@
+{
+    "name": "pim-dev",
+    "type": "module",
+    "private": true,
+    "scripts": {
+        "build": "nuxt build",
+        "dev": "nuxt dev",
+        "generate": "nuxt generate",
+        "preview": "nuxt preview",
+        "postinstall": "nuxt prepare",
+        "lint": "pnpm lint:styles && pnpm lint:scripts && pnpm lint:vue",
+        "lint:styles": "stylelint \"src/**/*.{css,vue}\" --cache",
+        "lint:scripts": "oxlint \"src/**/*.{js,mjs,ts,mts}\"",
+        "lint:vue": "eslint \"src/**/*.vue\" --cache",
+        "fix": "pnpm fix:styles && pnpm fix:scripts && pnpm fix:vue && pnpm fmt",
+        "fix:styles": "pnpm lint:styles --fix",
+        "fix:scripts": "pnpm lint:scripts --fix",
+        "fix:vue": "pnpm lint:vue --fix"
+    },
+    "dependencies": {
+        "nuxt": "^4.4.4",
+        "vue": "^3.5.33",
+        "vue-router": "^5.0.6"
+    },
+    "devDependencies": {
+        "@nuxt/eslint": "^1.15.2",
+        "@tailwindcss/vite": "^4.2.4",
+        "eslint": "^10.3.0",
+        "eslint-config-prettier": "^10.1.8",
+        "eslint-plugin-prettier": "^5.5.5",
+        "prettier": "^3.8.3",
+        "tailwindcss": "^4.2.4"
+    }
+}

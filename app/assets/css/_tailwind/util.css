@@ -1,0 +1,28 @@
+@utility pretty-scrollbar {
+    &::-webkit-scrollbar {
+        width: 5px;
+        height: 5px;
+    }
+
+    /* Track */
+    &::-webkit-scrollbar-track {
+        border-radius: 9999px;
+        background: var(--color-whisper);
+    }
+
+    /* Handle */
+    &::-webkit-scrollbar-thumb {
+        border-radius: 9999px;
+        background: var(--color-whisper-300);
+    }
+}
+
+@utility word-break {
+    hyphens: auto;
+    /* word-break: break-word; is deprecated */
+    word-break: auto-phrase;
+
+    @supports not (word-break: auto-phrase) {
+        overflow-wrap: break-word;
+    }
+}

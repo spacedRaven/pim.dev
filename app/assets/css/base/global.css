@@ -1,0 +1,38 @@
+* {
+    scroll-margin-block-start: var(--h-navbar);
+}
+
+::selection {
+    background: var(--color-primary);
+    color: var(--color-white);
+}
+
+*:focus:not(:focus-visible) {
+    outline: none;
+}
+
+*:focus-visible,
+[autofocus]:focus {
+    outline: 0.125rem solid var(--color-primary);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body,
+/* stylelint-disable-next-line selector-id-pattern */
+#__nuxt {
+    display: flex;
+    flex-direction: column;
+    min-height: 100dvh;
+    overflow-x: hidden;
+
+    main {
+        flex-grow: 1; /* So the footer is always on the bottom even if the page is short */
+    }
+}
+
+button {
+    cursor: pointer; /* No longer in Tailwind preflight */
+}

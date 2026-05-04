@@ -1,0 +1,34 @@
+/*
+Sources:
+https://github.com/argyleink/open-props/blob/main/src/props.media.css
+https://tailwindcss.com/docs/hover-focus-and-other-states#registering-a-custom-variant
+https://tailwindcss.com/docs/dark-mode#toggling-dark-mode-manually
+*/
+@custom-variant motionOK (@media (prefers-reduced-motion: no-preference));
+@custom-variant motionNotOK (@media (prefers-reduced-motion: reduce));
+@custom-variant opacityOK (@media (prefers-reduced-transparency: no-preference));
+@custom-variant opacityNotOK (@media (prefers-reduced-transparency: reduce));
+@custom-variant useDataOK (@media (prefers-reduced-data: no-preference));
+@custom-variant useDataNotOK (@media (prefers-reduced-data: reduce));
+@custom-variant dark (&:where(.dark, .dark *));
+@custom-variant highContrast (@media (prefers-contrast: more));
+@custom-variant lowContrast (@media (prefers-contrast: less));
+@custom-variant portrait (@media (orientation: portrait));
+@custom-variant landscape (@media (orientation: landscape));
+@custom-variant hdColor (@media (dynamic-range: high));
+@custom-variant touch (@media  (hover: none) and (pointer: coarse));
+@custom-variant stylus (@media  (hover: none) and (pointer: fine));
+@custom-variant pointer (@media  (hover) and (pointer: coarse));
+@custom-variant mouse (@media  (hover) and (pointer: fine));
+
+@custom-variant hoverfocus {
+    &:focus-within {
+        @slot;
+    }
+
+    @variant mouse {
+        &:hover {
+            @slot;
+        }
+    }
+}

@@ -1,0 +1,12 @@
+/* Tailwind */
+
+@import 'tailwindcss';
+@import './_tailwind/util.css';
+@import './_tailwind/custom-variants.css';
+@import './_tailwind/variables.css';
+@import './_tailwind/animations.css';
+
+/* Base */
+@import './base/fonts.css' layer(base);
+@import './base/global.css' layer(base);
+@import './base/type.css' layer(base);

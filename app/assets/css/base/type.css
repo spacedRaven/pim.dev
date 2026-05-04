@@ -1,0 +1,81 @@
+/* Base  */
+body {
+    font-family: var(--font-base);
+    font-size: var(--text-base);
+    font-weight: 400;
+    line-height: var(--text-base--line-height);
+    color: var(--color-secondary);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Text */
+p,
+small {
+    text-wrap: pretty;
+
+    /* Reset items */
+    &:empty {
+        display: none;
+        margin: 0;
+    }
+}
+
+b,
+strong {
+    font-weight: 500;
+}
+
+/* Headings */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+[class*='text-h'] {
+    @apply word-break;
+    text-wrap: balance;
+}
+
+h1,
+.text-h1,
+h2,
+.text-h2 {
+    font-weight: 400;
+}
+
+h3,
+.text-h3,
+h4,
+.text-h4,
+h5,
+.text-h5,
+h6,
+.text-h6 {
+    font-weight: 500;
+}
+
+h1 {
+    @apply text-h1;
+}
+
+h2 {
+    @apply text-h2;
+}
+
+h3 {
+    @apply text-h3;
+}
+
+h4 {
+    @apply text-h4;
+}
+
+h5 {
+    @apply text-h5;
+}
+
+h6 {
+    @apply text-h6;
+}
